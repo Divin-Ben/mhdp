@@ -1,0 +1,20 @@
+MHDP — PARTIE 3 : PUBLICATIONS DYNAMIQUES
+
+INSTALLATION SUR WAMP
+1. Arrêtez de préférence les services WAMP avant de remplacer les fichiers.
+2. Faites une copie de votre dossier C:\wamp64\www\mhdp actuel (ex. mhdp_sauvegarde).
+3. Décompressez cette archive. Copiez le dossier mhdp fourni dans C:\wamp64\www\ et remplacez les fichiers de l'ancienne version.
+4. NE SUPPRIMEZ PAS la base mhdp_db et ne réimportez pas le fichier SQL : vos publications et votre compte administrateur sont dans cette base.
+5. Vérifiez que le dossier uploads/publications existe et reste accessible en écriture par PHP.
+6. Redémarrez WAMP puis ouvrez http://localhost/mhdp/ .
+
+UTILISATION
+- Connectez-vous à http://localhost/mhdp/admin/login.php
+- Dans Publications, créez ou modifiez un contenu.
+- Choisissez la catégorie Réalisation, Projet ou Actualité.
+- Sélectionnez l'état « Publié », puis enregistrez.
+- Rechargez le site public : les réalisations/projets apparaissent dans « Nos projets » et les actualités dans « Actualités ».
+- Cliquez sur « Lire la suite » pour ouvrir la page complète de la publication.
+
+IMPORTANT
+Les contenus en Brouillon ou Archivé ne sont pas visibles publiquement. Les contenus déjà enregistrés dans MySQL sont conservés. Cette version a été vérifiée pour la syntaxe PHP ; le test final doit être effectué sur votre installation WAMP.

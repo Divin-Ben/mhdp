@@ -1,0 +1,12 @@
+MHDP — CONVERSION PHP + MYSQL POUR WAMP
+
+1. Décompressez le dossier mhdp dans C:\wamp64\www\
+2. Démarrez WAMP et attendez que l'icône soit verte.
+3. Ouvrez http://localhost/phpmyadmin/
+4. Importez database/mhdp_db.sql (onglet Importer).
+5. Vérifiez config/database.php. Valeurs locales par défaut : root / mot de passe vide.
+6. Ouvrez http://localhost/mhdp/
+
+Déjà fait : index.html converti en index.php sans refaire le design ; formulaire de contact traité côté PHP et enregistré dans la table messages avec PDO et requête préparée ; schéma de départ pour les comptes administrateurs et les publications.
+
+À noter : l'administration complète sera l'étape suivante. L'archive d'origine ne contient que le logo comme image locale ; plusieurs photos d'arrière-plan sont des images distantes définies dans le CSS. Les contenus de démonstration doivent être validés avant mise en ligne.

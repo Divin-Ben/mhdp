@@ -1,0 +1,31 @@
+# Fichiers secrets
+.env
+.env.*
+!.env.example
+
+# Journaux
+*.log
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
+
+# Dépendances Composer
+/vendor/
+
+# Fichiers générés ou privés
+/uploads/*
+!/uploads/.gitkeep
+
+/qrcodes/*
+!/qrcodes/.gitkeep
+
+# Configuration MySQL privée
+/config/database.php
+
+# Sauvegardes et exports de bases de données
+/database/*.sql
+/database/*.sql.gz
+/database/*.dump
+/database/*.bak
+/database/*.zip

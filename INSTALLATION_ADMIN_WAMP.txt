@@ -1,0 +1,20 @@
+INSTALLATION — ESPACE ADMINISTRATION MHDP
+
+1. Remplacez le dossier mhdp actuel par ce dossier mis à jour, ou copiez son contenu en conservant vos éventuelles données.
+2. Vérifiez que WAMP est vert et que la base mhdp_db existe déjà.
+3. Si vous avez déjà importé database/mhdp_db.sql lors de la première étape, aucune nouvelle importation n'est nécessaire. Sinon, importez ce fichier dans phpMyAdmin.
+4. Ouvrez une seule fois : http://localhost/mhdp/admin/setup.php
+5. Créez le premier compte administrateur avec un mot de passe fort (12 caractères minimum). Cette page se bloque automatiquement dès qu'un compte existe.
+6. Connectez-vous ensuite à : http://localhost/mhdp/admin/login.php
+
+FONCTIONS DISPONIBLES
+- Tableau de bord avec compteurs
+- Gestion des publications : réalisations, projets, actualités (création, modification, suppression, brouillon/publication/archivage)
+- Ajout d'image JPG, PNG ou WEBP (5 Mo maximum)
+- Messagerie : lecture, marquage comme lu, archivage, suppression et réponse via le logiciel de messagerie
+
+IMPORTANT
+- Faites une sauvegarde de votre dossier et de votre base avant toute mise à jour.
+- Supprimez ou bloquez admin/setup.php après la création du premier compte (il se bloque déjà si un compte existe).
+- La réponse aux messages ouvre votre logiciel de messagerie ; l'envoi directement depuis le tableau de bord nécessitera une configuration SMTP dans une étape ultérieure.
+- Les publications sont enregistrées dans MySQL. Leur affichage automatique sur les pages publiques sera connecté dans l'étape suivante.
